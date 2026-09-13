@@ -8,8 +8,8 @@
 ## wyd...
 
 ```
-* debugging/planning/designing until 12 AM
-* building edoara & suja
+* debugging/planning/designing until 12 AM (balance people balance)
+* building suja, a perimenopause care app - motivation behind app stems from mama bear
 ```
 
 ## my toolkit (bits & bolts)
